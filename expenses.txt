@@ -1,0 +1,3 @@
+Lunch,Food,12.5
+Gas,Transportation,33.58
+Hotel,Living Arrangement ,190.0
